@@ -229,7 +229,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="social-section">
+        {/* <section className="social-section">
           <div className="social-section__copy">
             <p className="eyebrow">Beyond the page</p>
             <h2>Continue the conversation.</h2>
@@ -239,7 +239,7 @@ export default function Home() {
             <span className="social-section__label">Follow along</span>
             <SocialLinks />
           </div>
-        </section>
+        </section> */}
         <CTASection />
         
 

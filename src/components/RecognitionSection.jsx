@@ -21,8 +21,8 @@ export default function RecognitionSection() {
 
       <section aria-labelledby="interview-heading" className="interview-section">
         <div className="interview-section__heading">
-          <p className="eyebrow">Featured conversation</p>
-          <h2 id="interview-heading">A closer look at the journey behind the work.</h2>
+          {/* <p className="eyebrow">Featured conversation</p> */}
+          {/* <h2 id="interview-heading">A closer look at the journey behind the work.</h2> */}
         </div>
         <article className="interview-card">
           <div className="interview-card__content">
